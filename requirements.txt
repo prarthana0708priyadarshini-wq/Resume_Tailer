@@ -1,0 +1,8 @@
+streamlit
+spacy
+sentence-transformers
+transformers
+python-docx
+pandas
+numpy
+torch
